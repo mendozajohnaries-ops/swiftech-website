@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | MOUSIX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="landing.html" class="logo">MOUSIX<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="warranty.html">Warranty</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="signin.html">Sign In</a>
+            <a href="cart.html">Cart</a>
+        </div>
+    </nav>
+</header>
+
+<main class="page">
+    <section class="form-section">
+        <p class="subtitle">WE'RE HERE TO HELP</p>
+        <h1>Contact Us</h1>
+        <p>Have questions? Send us a message.</p>
+
+        <form action="mailto:example@email.com" method="post"
+              enctype="text/plain">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject"
+                   placeholder="Subject" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6"
+                      placeholder="Write your message..." required></textarea>
+
+            <button type="submit" class="button">Send Message</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 MOUSIX. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
