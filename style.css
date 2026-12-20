@@ -739,6 +739,40 @@ footer {
     font-size: 12px;
 }
 
+/* WHOLE WEBSITE FADE ANIMATION */
+
+body {
+    animation: websiteFade 0.5s ease-in-out;
+}
+
+@keyframes websiteFade {
+    0% {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Smooth page transition when navigating */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    body {
+        animation: none;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
 
 /* 18. RESPONSIVE DESIGN */
 
