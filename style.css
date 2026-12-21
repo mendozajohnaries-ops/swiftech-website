@@ -93,6 +93,16 @@ header {
     color: #2878ff;
 }
 
+.nav-links a[aria-current="page"],
+.nav-actions a[aria-current="page"] {
+    color: #2878ff;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: #2878ff;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
 .nav-controls {
     display: flex;
     align-items: center;

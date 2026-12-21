@@ -32,6 +32,14 @@ function setTheme(theme) {
 const savedTheme = getPreferredTheme();
 setTheme(savedTheme);
 
+const currentPage = window.location.pathname.split("/").pop().toLowerCase() || "landing.html";
+document.querySelectorAll(".nav-links a, .nav-actions a").forEach((link) => {
+    const linkPage = new URL(link.href, window.location.href).pathname.split("/").pop().toLowerCase();
+    if (linkPage === currentPage) {
+        link.setAttribute("aria-current", "page");
+    }
+});
+
 let themeToggle = document.getElementById("theme-toggle");
 if (!themeToggle) {
     themeToggle = document.createElement("button");
