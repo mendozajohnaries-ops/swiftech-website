@@ -1,0 +1,26 @@
+/* 17. FOOTER */
+
+footer {
+    background: #202020;
+    color: white;
+    padding: 50px 8% 20px;
+}
+
+.footer-content {
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.footer-content p {
+    color: #aaa;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    text-align: center;
+    color: #aaa;
+    font-size: 12px;
+}

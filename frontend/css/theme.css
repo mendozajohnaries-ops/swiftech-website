@@ -1,0 +1,127 @@
+/* DARK MODE THEME TOGGLE */
+
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #202020;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-grid;
+    place-items: center;
+    transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+.theme-toggle:hover {
+    border-color: #2878ff;
+    transform: translateY(-2px);
+}
+
+.theme-toggle:focus-visible {
+    outline: 3px solid rgba(40, 120, 255, 0.35);
+    outline-offset: 3px;
+}
+
+/* DARK MODE */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+    background: #111827;
+    color: #f3f4f6;
+}
+
+html[data-theme="dark"] header,
+html[data-theme="dark"] .theme-toggle,
+html[data-theme="dark"] .product-info {
+    background: #172033;
+    color: #f3f4f6;
+}
+
+html[data-theme="dark"] .theme-toggle {
+    border-color: #44506a;
+}
+
+html[data-theme="dark"] .nav-button {
+    border-color: #d7deea;
+}
+
+html[data-theme="dark"] .nav-button:hover,
+html[data-theme="dark"] .button:hover,
+html[data-theme="dark"] .support-bottom .button:hover {
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .hero,
+html[data-theme="dark"] .support-hero,
+html[data-theme="dark"] .support-options,
+html[data-theme="dark"] .faq,
+html[data-theme="dark"] .promotion,
+html[data-theme="dark"] .about,
+html[data-theme="dark"] .cart-item,
+html[data-theme="dark"] .cart-summary,
+html[data-theme="dark"] .support-card,
+html[data-theme="dark"] .auth-section,
+html[data-theme="dark"] .product-card {
+    background: #1b2538;
+}
+
+html[data-theme="dark"] .description,
+html[data-theme="dark"] .section-heading > p:last-child,
+html[data-theme="dark"] .product-info p,
+html[data-theme="dark"] .about-page p,
+html[data-theme="dark"] .warranty-list,
+html[data-theme="dark"] .cart-item p,
+html[data-theme="dark"] .cart-summary p,
+html[data-theme="dark"] .form-section > p,
+html[data-theme="dark"] .support-hero > p:not(.subtitle),
+html[data-theme="dark"] .support-card p,
+html[data-theme="dark"] .faq-container details p,
+html[data-theme="dark"] .support-bottom > p:not(:first-child),
+html[data-theme="dark"] .promotion-content > p:not(.subtitle),
+html[data-theme="dark"] .feature p,
+html[data-theme="dark"] .about p,
+html[data-theme="dark"] .contact p {
+    color: #b8c1d1;
+}
+
+html[data-theme="dark"] .support-card:hover {
+    background: #243149;
+}
+
+html[data-theme="dark"] .form-section input,
+html[data-theme="dark"] .form-section textarea {
+    background: #111827;
+    color: #f3f4f6;
+    border-color: #44506a;
+}
+
+html[data-theme="dark"] .form-section input::placeholder,
+html[data-theme="dark"] .form-section textarea::placeholder {
+    color: #8f9aab;
+}
+
+html[data-theme="dark"] .cart-summary hr,
+html[data-theme="dark"] .faq-container details,
+html[data-theme="dark"] .feature {
+    border-color: #44506a;
+}
+
+html[data-theme="dark"] .button,
+html[data-theme="dark"] .support-bottom .button {
+    background: #2878ff;
+}
+
+html[data-theme="dark"] .support-bottom h2 {
+    color: #f3f4f6;
+}
+
+html[data-theme="dark"] footer {
+    background: #0b101a;
+}

@@ -1,0 +1,35 @@
+/* 7. ABOUT PAGE */
+
+.about-page {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-page h1 {
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+.about-page h2 {
+    font-size: 25px;
+    margin-top: 45px;
+    margin-bottom: 15px;
+}
+
+.about-page p {
+    color: #777;
+    line-height: 1.9;
+}
+
+.about-page .button {
+    margin-top: 35px;
+}
+
+.warranty-list {
+    display: inline-block;
+    text-align: left;
+    color: #777;
+    line-height: 2;
+    margin-top: 15px;
+}

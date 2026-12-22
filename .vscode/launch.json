@@ -8,7 +8,7 @@
             "type": "chrome",
             "request": "launch",
             "name": "Open landing.html",
-            "file": "d:\\Raian\\Code Practice\\project\\Mouse website\\swiftech-website\\landing.html"
+            "file": "d:\\Raian\\Code Practice\\project\\Mouse website\\swiftech-website\\frontend\\html\\landing.html"
         }
     ]
 }

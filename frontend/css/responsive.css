@@ -1,0 +1,126 @@
+/* 18. RESPONSIVE DESIGN */
+
+@media (max-width: 1200px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        position: static;
+        transform: none;
+        flex: 1 0 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    /* NAVIGATION */
+
+    .navbar {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex: 1 0 100%;
+        gap: 15px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+
+    /* HOME */
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 70px 6%;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+    }
+
+
+    /* PRODUCTS */
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* PROMOTION */
+
+    .promotion {
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+    /* FEATURES */
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* CART */
+
+    .cart-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+    /* SUPPORT */
+
+    .support-container {
+        grid-template-columns: 1fr;
+    }
+
+    .support-hero {
+        padding: 80px 6%;
+    }
+
+
+    /* FORMS */
+
+    .auth-section {
+        padding: 25px;
+    }
+
+
+    /* ABOUT */
+
+    .about-page h1 {
+        font-size: 36px;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        padding: 40px 6% 20px;
+    }
+
+}

@@ -1,0 +1,19 @@
+/* 3. BUTTONS */
+
+.button {
+    display: inline-block;
+    background: #222222;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #2878ff;
+    transform: translateY(-3px);
+}
