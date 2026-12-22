@@ -1,4 +1,4 @@
-const THEME_STORAGE_KEY = "mousix-theme";
+const THEME_STORAGE_KEY = "swiftech-theme";
 
 function getPreferredTheme() {
     const savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
